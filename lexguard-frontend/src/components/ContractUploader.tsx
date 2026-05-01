@@ -64,7 +64,7 @@ export default function ContractUploader() {
   // Shared API Call
   const sendToAI = async (text: string) => {
     try {
-      const response = await axios.post('http://localhost:5000/api/analyze', {
+      const response = await axios.post('https://lexguard-s1by.onrender.com/api/analyze', {
         contractText: text
       });
       setResults(response.data);
